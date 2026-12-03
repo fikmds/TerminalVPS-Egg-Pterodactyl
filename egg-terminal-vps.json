@@ -5,7 +5,7 @@
     "update_url": null
   },
   "exported_at": "2026-12-03T12:09:38+00:00",
-  "name": "Debian / Ubuntu Terminal",
+  "name": "Terminal VPS (Debian / Ubuntu)",
   "author": "fikxzmodss@gmail.com",
   "description": "Interactive Linux terminal egg for Pterodactyl. Pick Debian 12/13 or Ubuntu 24.04 as the container image and use the console as a shell: every line you send is executed inside the container. Persistent /home/container, custom .bashrc, MOTD and an optional startup.sh hook.",
   "features": null,
